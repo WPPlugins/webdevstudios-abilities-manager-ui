@@ -1,0 +1,29 @@
+{
+	"name": "agent-guardrails",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Admin screen for Agent Guardrails.",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build admin=./assets/src/admin/index.js",
+		"start": "wp-scripts start admin=./assets/src/admin/index.js",
+		"lint:js": "wp-scripts lint-js assets/src",
+		"lint:css": "wp-scripts lint-style \"assets/src/**/*.scss\"",
+		"format": "wp-scripts format assets/src",
+		"lint:php": "composer lint",
+		"format:php": "composer lint:fix",
+		"format:css": "wp-scripts lint-style \"assets/src/**/*.scss\" --fix"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "35.0.0"
+	},
+	"dependencies": {
+		"@wordpress/api-fetch": "^8.2.0",
+		"@wordpress/components": "^45.0.0",
+		"@wordpress/date": "^6.2.0",
+		"@wordpress/dom-ready": "^5.2.0",
+		"@wordpress/element": "^10.2.0",
+		"@wordpress/i18n": "^7.2.0",
+		"@wordpress/url": "^5.2.0"
+	}
+}

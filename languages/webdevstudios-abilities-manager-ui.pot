@@ -1,0 +1,2393 @@
+# Copyright (C) 2026 WebDevStudios
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WebDevStudios Abilities Manager UI 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/webdevstudios-abilities-manager-ui\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-22T17:27:43+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.13.0-alpha\n"
+"X-Domain: webdevstudios-abilities-manager-ui\n"
+
+#. Plugin Name of the plugin
+#: webdevstudios-abilities-manager-ui.php:3
+msgid "WebDevStudios Abilities Manager UI"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: webdevstudios-abilities-manager-ui.php:4
+msgid "https://pluginize.com/plugins/webdevstudios-abilities-manager-ui/"
+msgstr ""
+
+#. Description of the plugin
+#: webdevstudios-abilities-manager-ui.php:5
+msgid "Control which abilities AI apps can use on your site. Read only by default, deleting stays off until you allow it, and every ability call is logged."
+msgstr ""
+
+#. Author of the plugin
+#: webdevstudios-abilities-manager-ui.php:9
+msgid "WebDevStudios"
+msgstr ""
+
+#. Author URI of the plugin
+#: webdevstudios-abilities-manager-ui.php:10
+msgid "https://webdevstudios.com/"
+msgstr ""
+
+#. translators: %s: Link to leave a review.
+#: src/Admin/Branding.php:124
+#, php-format
+msgid "Find Abilities Manager UI useful? %s"
+msgstr ""
+
+#: src/Admin/Branding.php:125
+msgid "Leave a review"
+msgstr ""
+
+#. translators: %s: Plugin version.
+#: src/Admin/Branding.php:140
+#, php-format
+msgid "Abilities Manager UI %s"
+msgstr ""
+
+#: src/Admin/Branding.php:162
+#: assets/src/admin/Branding.js:180
+msgid "Support"
+msgstr ""
+
+#: src/Admin/Branding.php:163
+msgid "AI development by WebDevStudios"
+msgstr ""
+
+#: src/Admin/NoticeDismissal.php:125
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/Page.php:93
+#: assets/src/admin/App.js:219
+msgid "Abilities Manager UI"
+msgstr ""
+
+#: src/Admin/Page.php:112
+#: assets/src/admin/App.js:311
+#: assets/src/admin/PersonView.js:242
+#: assets/src/admin/Roles.js:530
+msgid "Roles & People"
+msgstr ""
+
+#: src/Admin/Page.php:113
+#: assets/src/admin/App.js:327
+msgid "Abilities"
+msgstr ""
+
+#: src/Admin/Page.php:114
+#: assets/src/admin/App.js:334
+#: assets/src/admin/LogTab.js:71
+msgid "Activity Log"
+msgstr ""
+
+#. translators: %d: Number of abilities waiting for review.
+#: src/Admin/Page.php:184
+#, php-format
+msgid "%d new ability to review"
+msgid_plural "%d new abilities to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Page.php:238
+msgid "Manage"
+msgstr ""
+
+#: src/Admin/Page.php:306
+msgid "The Abilities Manager UI screen has not been built. Run npm run build in the plugin folder."
+msgstr ""
+
+#. translators: 1: Number of abilities. 2: Plugin names, such as "WooCommerce, Yoast SEO".
+#: src/Admin/ReviewNotice.php:99
+#, php-format
+msgid "%1$d new AI action from %2$s is blocked until you review it."
+msgid_plural "%1$d new AI actions from %2$s are blocked until you review them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of abilities.
+#: src/Admin/ReviewNotice.php:105
+#, php-format
+msgid "%d new AI action is blocked until you review it."
+msgid_plural "%d new AI actions are blocked until you review them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReviewNotice.php:111
+msgid "Abilities Manager UI:"
+msgstr ""
+
+#: src/Admin/ReviewNotice.php:114
+#: assets/src/admin/CatalogTab.js:895
+msgid "Review"
+msgstr ""
+
+#: src/Admin/SetupNotice.php:61
+msgid "Abilities Manager UI is on."
+msgstr ""
+
+#: src/Admin/SetupNotice.php:62
+msgid "AI apps can only use abilities that read until you choose what they may use."
+msgstr ""
+
+#: src/Admin/SetupNotice.php:64
+#: assets/src/admin/Overview.js:446
+msgid "Finish setup"
+msgstr ""
+
+#: src/Connections.php:72
+msgid "Every action an AI app takes goes through Abilities Manager UI."
+msgstr ""
+
+#: src/Connections.php:81
+msgid "Abilities Manager UI covers the WordPress actions WPVibe runs. WPVibe’s own tools, such as editing files and running WP-CLI, aren’t covered."
+msgstr ""
+
+#: src/Connections.php:82
+msgid "Turn off the WPVibe tools you don’t want in WPVibe’s settings."
+msgstr ""
+
+#: src/Connections.php:90
+msgid "Abilities Manager UI covers Royal MCP tools that run as WordPress actions."
+msgstr ""
+
+#: src/Connections.php:91
+msgid "Check Royal MCP’s settings for tools that run outside WordPress actions."
+msgstr ""
+
+#: src/Connections.php:99
+msgid "Abilities Manager UI only covers WordPress actions you expose through Easy MCP AI. Its built-in tools aren’t covered."
+msgstr ""
+
+#: src/Connections.php:100
+msgid "Limit Easy MCP AI’s built-in tools in its own settings."
+msgstr ""
+
+#: src/Connections.php:108
+msgid "AI Engine runs most of its tools itself, so Abilities Manager UI can’t control them. WordPress actions it runs are covered."
+msgstr ""
+
+#: src/Connections.php:109
+msgid "Limit AI Engine’s MCP tools in its own settings."
+msgstr ""
+
+#: src/Connections.php:117
+msgid "Abilities Manager UI covers WordPress actions miniOrange runs through an Application Password. Its own tools aren’t covered."
+msgstr ""
+
+#: src/Connections.php:118
+msgid "Limit miniOrange’s tools in its own settings."
+msgstr ""
+
+#: src/Enforcement/PermissionFilter.php:122
+msgid "A site admin can change this on the Abilities Manager UI screen in the WordPress admin."
+msgstr ""
+
+#. translators: %s: Where to change it.
+#: src/Enforcement/PermissionFilter.php:128
+#, php-format
+msgid "Blocked by Abilities Manager UI: a site admin has turned off AI connections for this account. %s"
+msgstr ""
+
+#: src/Enforcement/PermissionFilter.php:137
+msgid "Blocked by Abilities Manager UI: a site admin has paused all AI on this site."
+msgstr ""
+
+#: src/Enforcement/PermissionFilter.php:141
+msgid "Blocked by Abilities Manager UI: its rules couldn’t be read, so it’s blocking AI actions to stay safe. A site admin should check the Abilities Manager UI screen in the WordPress admin."
+msgstr ""
+
+#. translators: 1: Role name, such as Editor. 2: Action name. 3: Where to change it.
+#: src/Enforcement/PermissionFilter.php:149
+#, php-format
+msgid "Blocked by Abilities Manager UI: the %1$s role isn’t allowed to use “%2$s”. %3$s"
+msgstr ""
+
+#. translators: 1: Action name. 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:159
+#, php-format
+msgid "Blocked by Abilities Manager UI: “%1$s” is new on this site, and a site admin hasn’t reviewed it for AI yet. %2$s"
+msgstr ""
+
+#. translators: 1: Action name. 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:168
+#, php-format
+msgid "Blocked by Abilities Manager UI: a site admin has turned “%1$s” off for AI on this site. %2$s"
+msgstr ""
+
+#. translators: %s: Action name.
+#: src/Enforcement/PermissionFilter.php:177
+#, php-format
+msgid "“%s” can delete things"
+msgstr ""
+
+#. translators: %s: Action name.
+#: src/Enforcement/PermissionFilter.php:180
+#, php-format
+msgid "“%s” probably only reads, but its plugin doesn’t say so"
+msgstr ""
+
+#. translators: %s: Action name.
+#: src/Enforcement/PermissionFilter.php:183
+#, php-format
+msgid "“%s” probably makes changes, but its plugin doesn’t say so"
+msgstr ""
+
+#. translators: %s: Action name.
+#: src/Enforcement/PermissionFilter.php:186
+#, php-format
+msgid "“%s” makes changes"
+msgstr ""
+
+#. translators: %s: Action name.
+#: src/Enforcement/PermissionFilter.php:189
+#, php-format
+msgid "“%s” doesn’t say whether it changes or deletes anything"
+msgstr ""
+
+#. translators: 1: Action name. 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:198
+#, php-format
+msgid "Blocked by Abilities Manager UI: AI is turned off for this account, so it can’t use “%1$s” until a site admin allows it. %2$s"
+msgstr ""
+
+#. translators: 1: Why the action is off, such as "“Delete post” can delete things". 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:207
+#, php-format
+msgid "Blocked by Abilities Manager UI: this account’s AI can read and make changes, but not delete, and %1$s. %2$s"
+msgstr ""
+
+#. translators: 1: Why the action is off, such as "“Delete post” can delete things". 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:210
+#, php-format
+msgid "Blocked by Abilities Manager UI: this account’s AI can only read until a site admin allows more, and %1$s. %2$s"
+msgstr ""
+
+#. translators: 1: Action name. 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:219
+#, php-format
+msgid "Blocked by Abilities Manager UI: a site rule doesn’t allow “%1$s” right now. %2$s"
+msgstr ""
+
+#. translators: 1: Action name. 2: Where to change it.
+#: src/Enforcement/PermissionFilter.php:228
+#, php-format
+msgid "Blocked by Abilities Manager UI: this account’s AI isn’t allowed to use “%1$s”. %2$s"
+msgstr ""
+
+#: src/Enforcement/SelfProtection.php:150
+msgid "AI apps can't view or change Abilities Manager UI. Sign in to WordPress to manage it."
+msgstr ""
+
+#: src/Enforcement/SelfProtection.php:190
+msgid "AI apps can't deactivate or delete Abilities Manager UI. Sign in to WordPress to manage it."
+msgstr ""
+
+#: src/Policy/Baseline.php:103
+#: src/Policy/Baseline.php:104
+#: src/Policy/Presets.php:50
+#: assets/src/admin/access.js:433
+#: assets/src/admin/ui.js:275
+#: assets/src/admin/ui.js:607
+msgid "Read only"
+msgstr ""
+
+#: src/Policy/Baseline.php:105
+msgid "AI can view and search content, like listing posts or opening an order. It can’t create, change, or delete anything."
+msgstr ""
+
+#: src/Policy/Baseline.php:108
+#: src/Policy/Baseline.php:109
+#: src/Policy/Presets.php:54
+#: assets/src/admin/access.js:440
+#: assets/src/admin/ui.js:283
+msgid "Make changes, never delete"
+msgstr ""
+
+#: src/Policy/Baseline.php:110
+msgid "AI can view, create, and edit content, within what each person can already do in WordPress. Deleting stays off."
+msgstr ""
+
+#: src/Policy/Baseline.php:113
+#: src/Policy/Baseline.php:114
+#: src/Policy/Presets.php:58
+#: assets/src/admin/DangerZone.js:206
+#: assets/src/admin/ui.js:267
+msgid "All off"
+msgstr ""
+
+#: src/Policy/Baseline.php:115
+msgid "AI can’t use any ability until you allow it for a role or a person."
+msgstr ""
+
+#: src/Policy/Presets.php:51
+msgid "Read content, orders, and settings. Changes nothing."
+msgstr ""
+
+#: src/Policy/Presets.php:55
+msgid "Read, create, and edit. Never deletes."
+msgstr ""
+
+#: src/Policy/Presets.php:59
+msgid "AI can’t use any ability, not even ones that read. Choose each action yourself."
+msgstr ""
+
+#: src/Rest/AgentsController.php:135
+msgid "No user has that username, email, or ID."
+msgstr ""
+
+#: src/Rest/AgentsController.php:164
+msgid "Your own account can’t be an agent account. Choose an account used only by an AI app."
+msgstr ""
+
+#: src/Rest/AgentsController.php:173
+msgid "An account that can manage users, plugins, themes, or settings can’t be an agent account. Choose one with a lower role."
+msgstr ""
+
+#: src/Rest/AgentsController.php:189
+msgid "You are not allowed to edit this user."
+msgstr ""
+
+#. translators: %s: Person's name.
+#: src/Rest/AgentsController.php:250
+#, php-format
+msgid "%s’s role can only read in WordPress, so their AI can’t make changes. To let them use one action that changes something, turn that action on for them."
+msgstr ""
+
+#: src/Rest/AgentsController.php:296
+msgid "You are not allowed to manage Application Passwords for this user."
+msgstr ""
+
+#: src/Rest/AgentsController.php:343
+#: src/Rest/AgentsController.php:364
+#: src/Rest/Controller.php:420
+#: src/Rest/Controller.php:675
+msgid "That user does not exist."
+msgstr ""
+
+#: src/Rest/AgentsController.php:368
+msgid "People manage their own Application Passwords from their profile."
+msgstr ""
+
+#: src/Rest/Controller.php:117
+msgid "Confirms turning on abilities that delete, or don’t say what they do."
+msgstr ""
+
+#: src/Rest/Controller.php:141
+msgid "default to approve the abilities, so role and person settings apply, or off to keep them blocked by adding a block to every role."
+msgstr ""
+
+#: src/Rest/Controller.php:163
+msgid "The role’s own default for AI. Null or left out follows the site’s default."
+msgstr ""
+
+#: src/Rest/Controller.php:181
+msgid "What AI may do when no rule says otherwise."
+msgstr ""
+
+#: src/Rest/Controller.php:203
+msgid "How to treat the ability: read, change, or delete. Null or left out goes back to Abilities Manager UI’s own judgment."
+msgstr ""
+
+#: src/Rest/Controller.php:209
+msgid "Confirms treating the ability as read only, which turns it on for AI by default."
+msgstr ""
+
+#: src/Rest/Controller.php:341
+msgid "The saved rules could not be read, so every ability call is being denied."
+msgstr ""
+
+#: src/Rest/Controller.php:385
+#: src/Rest/Controller.php:472
+msgid "The saved rules could not be read."
+msgstr ""
+
+#: src/Rest/Controller.php:400
+msgid "Turning on actions that delete, or don’t say what they do, needs confirmation."
+msgstr ""
+
+#. translators: %s: Role slug.
+#: src/Rest/Controller.php:413
+#: src/Rest/Controller.php:533
+#, php-format
+msgid "No role named %s exists."
+msgstr ""
+
+#. translators: %s: Ability name.
+#: src/Rest/Controller.php:434
+#, php-format
+msgid "WordPress won’t let them use %s, so it can’t be turned on for AI. It needs a permission they don’t have, or it deletes and they can only read."
+msgstr ""
+
+#. translators: %s: Role name.
+#: src/Rest/Controller.php:545
+#, php-format
+msgid "The %s role can only read in WordPress, so its AI can’t make changes. To let it use one action that changes something, turn that action on for the role."
+msgstr ""
+
+#: src/Rest/Controller.php:608
+msgid "No ability with that name is registered."
+msgstr ""
+
+#: src/Rest/Controller.php:614
+msgid "This ability’s plugin already says what it does, and nothing about it suggests otherwise, so Guardrails follows that."
+msgstr ""
+
+#: src/Rest/Controller.php:618
+msgid "Treating an action as read only turns it on for AI by default, so it needs confirmation."
+msgstr ""
+
+#: src/Rest/Controller.php:815
+msgid "kept blocked for every role"
+msgstr ""
+
+#: src/Rest/Controller.php:815
+msgid "approved"
+msgstr ""
+
+#. translators: 1: Role name. 2: The default, such as "Read only".
+#: src/Rest/Controller.php:828
+#, php-format
+msgid "%1$s role default: %2$s"
+msgstr ""
+
+#. translators: %s: Role name.
+#: src/Rest/Controller.php:830
+#, php-format
+msgid "%s role follows the site’s default"
+msgstr ""
+
+#. translators: %s: The default, such as "Read only".
+#: src/Rest/Controller.php:834
+#, php-format
+msgid "default for AI: %s"
+msgstr ""
+
+#: src/Rest/Controller.php:839
+msgid "treated as read only"
+msgstr ""
+
+#: src/Rest/Controller.php:840
+msgid "treated as making changes"
+msgstr ""
+
+#: src/Rest/Controller.php:841
+msgid "treated like delete"
+msgstr ""
+
+#: src/Rest/Controller.php:842
+msgid "back to Abilities Manager UI’s own judgment"
+msgstr ""
+
+#. translators: %d: User ID.
+#: src/Rest/Controller.php:852
+#: assets/src/admin/LogTab.js:25
+#, php-format,js-format
+msgid "Deleted user #%d"
+msgstr ""
+
+#. translators: %s: Role name, such as Editor.
+#. translators: %s: Role name.
+#. translators: %s: WordPress role.
+#: src/Rest/Controller.php:859
+#: assets/src/admin/PersonView.js:216
+#: assets/src/admin/PersonView.js:263
+#: assets/src/admin/Roles.js:537
+#, php-format,js-format
+msgid "%s role"
+msgstr ""
+
+#. translators: 1: Required PHP version. 2: Current PHP version.
+#: webdevstudios-abilities-manager-ui.php:85
+#, php-format
+msgid "Abilities Manager UI needs PHP %1$s or newer. This site runs PHP %2$s. Ask your host to upgrade PHP."
+msgstr ""
+
+#. translators: %s: Required WordPress version.
+#: webdevstudios-abilities-manager-ui.php:94
+#, php-format
+msgid "Abilities Manager UI needs WordPress %s or newer. Update WordPress to turn it on."
+msgstr ""
+
+#: webdevstudios-abilities-manager-ui.php:104
+msgid "Until then, agent permissions are not being enforced."
+msgstr ""
+
+#. translators: %s: WordPress permission names, such as "manage_options".
+#: assets/src/admin/access.js:108
+#, js-format
+msgid "Locked: WordPress won’t let their role use it (needs %s)."
+msgstr ""
+
+#. translators: %s: WordPress permission names, such as "manage_options".
+#: assets/src/admin/access.js:116
+#, js-format
+msgid "Locked: WordPress won’t let this role use it (needs %s)."
+msgstr ""
+
+#: assets/src/admin/access.js:126
+msgid "Locked: their role can only read in WordPress, so it can’t delete."
+msgstr ""
+
+#: assets/src/admin/access.js:130
+msgid "Locked: this role can only read in WordPress, so it can’t delete."
+msgstr ""
+
+#. translators: %s: The default, such as "Read only".
+#: assets/src/admin/access.js:398
+#, js-format
+msgid "Follows role: %s"
+msgstr ""
+
+#: assets/src/admin/access.js:404
+msgid "Follows role"
+msgstr ""
+
+#. translators: 1: Chip label, such as "Follows role: Read only". 2: Number of actions.
+#: assets/src/admin/access.js:410
+#, js-format
+msgid "%1$s, +%2$d that deletes"
+msgid_plural "%1$s, +%2$d that delete"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/access.js:426
+msgid "Everything off"
+msgstr ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/access.js:451
+#, js-format
+msgid "Custom: %d action"
+msgid_plural "Custom: %d actions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/AgentDialogs.js:43
+#: assets/src/admin/App.js:421
+#: assets/src/admin/DangerZone.js:131
+#: assets/src/admin/Setup.js:188
+#: assets/src/admin/TreatAs.js:135
+msgid "Cancel"
+msgstr ""
+
+#. translators: %s: Your display name.
+#: assets/src/admin/AgentDialogs.js:97
+#: assets/src/admin/Overview.js:509
+#: assets/src/admin/PeopleTab.js:274
+#: assets/src/admin/PersonView.js:251
+#, js-format
+msgid "You (%s)"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:118
+msgid "Choose an account."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:122
+msgid "Choose a person."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:143
+#: assets/src/admin/PeopleTab.js:184
+#: assets/src/admin/PeopleTab.js:399
+msgid "Add a person or agent"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:151
+msgid "Everyone’s AI follows their role by default. Add someone here to give them their own AI settings, or mark an existing account as an AI agent. Nobody’s own WordPress access changes."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:162
+msgid "Whose AI is it?"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:170
+msgid "A person on this site"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:174
+msgid "For someone who connects AI apps to their own account, including you. Their own work in WordPress isn’t affected."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:181
+msgid "A dedicated agent account"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:185
+msgid "An existing account used only by an AI app, for shared or automated agents. Everything it does counts as AI."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:199
+msgid "Abilities Manager UI doesn’t create accounts. Add the account in WordPress first, with a role below Administrator, then choose it here."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:211
+msgid "Add a user in WordPress"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:225
+msgid "Find the account"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:229
+msgid "Find someone else"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:234
+msgid "Name, username, or email"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:244
+#: assets/src/admin/PeopleTab.js:223
+msgid "Account"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:245
+msgid "Person"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:255
+msgid "What can the AI do to start?"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:267
+msgid "Add"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:281
+msgid "The account stays, but it’s no longer a dedicated agent. Its AI access rules are removed, so any AI app it connects is blocked until you set it up again."
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/AgentDialogs.js:289
+#, js-format
+msgid "This removes the rules for %s’s AI apps, so they’re blocked from every ability again. Their own work in WordPress isn’t affected."
+msgstr ""
+
+#. translators: %s: Agent name.
+#: assets/src/admin/AgentDialogs.js:308
+#, js-format
+msgid "Remove %s?"
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/AgentDialogs.js:316
+#, js-format
+msgid "Remove AI access for %s?"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:338
+msgid "Remove agent"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:342
+#: assets/src/admin/PersonView.js:807
+msgid "Remove AI access"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:386
+msgid "Copied"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:387
+msgid "Copy"
+msgstr ""
+
+#. translators: %s: Agent name.
+#: assets/src/admin/AgentDialogs.js:442
+#, js-format
+msgid "Connect an AI app to %s"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:453
+msgid "The MCP Adapter plugin isn’t active. AI apps connect through it, so install and activate it first."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:463
+msgid "AI apps sign in with an Application Password. Create one for this account in WordPress, then use it in the app’s settings. Abilities Manager UI never creates or sees the password."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:476
+msgid "Open Application Passwords in WordPress"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:484
+msgid "Claude Desktop, Cursor, or VS Code"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:488
+msgid "Add this to the app’s MCP settings file, replace YOUR-APPLICATION-PASSWORD with the password WordPress shows you, then restart the app. Needs Node.js on your computer."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:497
+msgid "Application Passwords are turned off on this site. WordPress only allows them over HTTPS or on local development sites, so desktop and HTTP apps can’t connect yet."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:506
+msgid "On this computer with WP-CLI"
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:510
+msgid "For a local site only. The app starts WordPress directly as this agent, with no password."
+msgstr ""
+
+#: assets/src/admin/AgentDialogs.js:520
+msgid "Done"
+msgstr ""
+
+#: assets/src/admin/App.js:225
+msgid "Choose which abilities AI apps can use on this site. Abilities Manager UI only limits AI: it never changes anyone’s WordPress permissions."
+msgstr ""
+
+#: assets/src/admin/App.js:240
+#: assets/src/admin/App.js:433
+msgid "Pause all AI"
+msgstr ""
+
+#: assets/src/admin/App.js:252
+msgid "All AI is paused."
+msgstr ""
+
+#: assets/src/admin/App.js:257
+msgid "No AI app can use an ability until you resume it. Requests an AI app sends straight to the WordPress REST API aren’t covered."
+msgstr ""
+
+#: assets/src/admin/App.js:266
+msgid "Resume"
+msgstr ""
+
+#. translators: %d: Number of new abilities.
+#: assets/src/admin/App.js:321
+#, js-format
+msgid "Abilities · %d new"
+msgstr ""
+
+#: assets/src/admin/App.js:403
+msgid "Turn on emergency stop?"
+msgstr ""
+
+#: assets/src/admin/App.js:411
+msgid "Every ability will be blocked for every AI app until you resume it. Requests an AI app sends straight to the WordPress REST API aren’t covered: to stop those, revoke the app’s sign-in, such as its Application Password. People working in WordPress themselves aren’t affected."
+msgstr ""
+
+#: assets/src/admin/Branding.js:23
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: assets/src/admin/Branding.js:55
+msgid "WebDevStudios services"
+msgstr ""
+
+#: assets/src/admin/Branding.js:71
+msgid "WebDevStudios (opens in a new tab)"
+msgstr ""
+
+#: assets/src/admin/Branding.js:81
+msgid "From the team behind Abilities Manager UI"
+msgstr ""
+
+#: assets/src/admin/Branding.js:88
+msgid "Bringing AI agents into WordPress?"
+msgstr ""
+
+#: assets/src/admin/Branding.js:94
+msgid "WebDevStudios builds MCP integrations, custom abilities, and AI workflows for WordPress, with the same care for safety that went into this plugin."
+msgstr ""
+
+#: assets/src/admin/Branding.js:107
+msgid "Talk to us about AI"
+msgstr ""
+
+#: assets/src/admin/Branding.js:116
+msgid "About WebDevStudios"
+msgstr ""
+
+#: assets/src/admin/Branding.js:126
+msgid "Hide this"
+msgstr ""
+
+#: assets/src/admin/Branding.js:148
+msgid "Built by"
+msgstr ""
+
+#. translators: %s: Plugin version.
+#: assets/src/admin/Branding.js:160
+#, js-format
+msgid "Version %s"
+msgstr ""
+
+#: assets/src/admin/Branding.js:171
+msgid "Help and support"
+msgstr ""
+
+#: assets/src/admin/Branding.js:177
+msgid "Docs"
+msgstr ""
+
+#: assets/src/admin/Branding.js:183
+msgid "Rate on WordPress.org"
+msgstr ""
+
+#: assets/src/admin/Branding.js:192
+msgid "Need help with AI on WordPress? Talk to WDS"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:43
+msgid "Its plugin says it’s safer, but the WordPress permissions it needs say otherwise. Using the stricter one."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:47
+msgid "Its plugin says it’s safer, but its name says otherwise. Using the stricter one."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:59
+msgid "Its plugin says so"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:68
+msgid "Set by a site admin"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:77
+msgid "Based on the WordPress permissions it needs. Its plugin doesn’t say."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:86
+msgid "Guessed from its name. Its plugin doesn’t say."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:95
+msgid "Its plugin doesn’t say what it does."
+msgstr ""
+
+#. translators: 1: Names. 2: How many more.
+#: assets/src/admin/CatalogTab.js:127
+#, js-format
+msgid "%1$s +%2$d more"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:149
+msgid "Nobody until you review it"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:153
+msgid "Nobody"
+msgstr ""
+
+#. translators: %s: Role names.
+#: assets/src/admin/CatalogTab.js:169
+#, js-format
+msgid "%s. Its own permission check in WordPress can still refuse some of them."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:178
+msgid "Every role"
+msgstr ""
+
+#. translators: %s: WordPress permission names, such as "manage_options".
+#: assets/src/admin/CatalogTab.js:189
+#, js-format
+msgid "Only roles WordPress allows (needs %s)"
+msgstr ""
+
+#. translators: %s: People's names.
+#: assets/src/admin/CatalogTab.js:204
+#, js-format
+msgid "Plus %s (own setting)"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:238
+msgid "Change who can use this"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:247
+msgid "Who can use an ability is set on each role, or for one person. Pick a role to change it there."
+msgstr ""
+
+#. translators: %d: Number of users.
+#: assets/src/admin/CatalogTab.js:283
+#: assets/src/admin/Roles.js:234
+#: assets/src/admin/Roles.js:543
+#, js-format
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/CatalogTab.js:299
+msgid "On"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:305
+#: assets/src/admin/ui.js:603
+msgid "Off"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:310
+msgid "WordPress won’t allow"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:321
+msgid "To change it for one person, open them from Roles & People."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:347
+msgid "New: blocked until reviewed"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:359
+msgid "Approve"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:370
+msgid "Keep blocked"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:409
+msgid "Unknown plugin"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:425
+msgid "New, waiting for review"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:429
+msgid "A plugin added these. AI can’t use them until you decide."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:446
+msgid "Can delete, and AI can use it"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:450
+msgid "Turned on for a role or person in the Danger Zone. Check it’s still needed."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:460
+msgid "Not confirmed by its plugin"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:464
+msgid "Abilities Manager UI guessed what these do from their names or the WordPress permissions they need, went with a stricter guess than their plugin’s own description, or treats them like Delete. Confirm what they really do."
+msgstr ""
+
+#. translators: %d: Number of days.
+#: assets/src/admin/CatalogTab.js:476
+#, js-format
+msgid "Used by AI in the last %d days"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:482
+msgid "What AI apps actually do on this site."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:500
+#: assets/src/admin/Overview.js:40
+#: assets/src/admin/ui.js:112
+#: assets/src/admin/ui.js:648
+msgid "Read"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:505
+#: assets/src/admin/Overview.js:49
+#: assets/src/admin/Overview.js:442
+#: assets/src/admin/ui.js:117
+msgid "Change"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:510
+msgid "Update"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:515
+#: assets/src/admin/Overview.js:58
+#: assets/src/admin/ui.js:122
+msgid "Delete"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:520
+msgid "Don’t say"
+msgstr ""
+
+#. translators: %d: Number of users.
+#: assets/src/admin/CatalogTab.js:538
+#, js-format
+msgid "Role · %d user"
+msgid_plural "Role · %d users"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/CatalogTab.js:562
+msgid "Person, own setting"
+msgstr ""
+
+#. translators: %d: Number of roles. Title case, used in a headline.
+#: assets/src/admin/CatalogTab.js:578
+#, js-format
+msgid "%d Role"
+msgid_plural "%d Roles"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of people. Title case, used in a headline.
+#: assets/src/admin/CatalogTab.js:588
+#, js-format
+msgid "%d Person"
+msgid_plural "%d People"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: "2 Roles". 2: "1 Person".
+#: assets/src/admin/CatalogTab.js:600
+#, js-format
+msgid "%1$s and %2$s"
+msgstr ""
+
+#. translators: %s: Who, such as "1 Role and 2 People".
+#: assets/src/admin/CatalogTab.js:609
+#, js-format
+msgid "AI Can Delete for %s"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:711
+msgid "Sitewide Abilities"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:717
+msgid "Plugins add abilities: single actions like “Create a post” or “List orders”. AI apps can only do what’s listed here. This page shows what each one does and who AI can use it for. To change who can use one, edit a role or a person."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:728
+msgid "All abilities"
+msgstr ""
+
+#. translators: %d: Number of plugins.
+#: assets/src/admin/CatalogTab.js:740
+#, js-format
+msgid "from %d plugin"
+msgid_plural "from %d plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/CatalogTab.js:769
+msgid "What they do"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:808
+msgid "“Don’t say” means the plugin doesn’t say what it does, so Abilities Manager UI treats it like Delete."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:830
+msgid "Who AI can delete for"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:838
+msgid "AI Can’t Delete Anything"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:845
+msgid "These have Danger Zone actions turned on: abilities that delete, or don’t say what they do. Check each is still needed."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:849
+msgid "Every action that deletes, or doesn’t say what it does, is off for every role and person."
+msgstr ""
+
+#. translators: %d: Number of abilities.
+#: assets/src/admin/CatalogTab.js:871
+#: assets/src/admin/CatalogTab.js:1205
+#, js-format
+msgid "%d ability"
+msgid_plural "%d abilities"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/CatalogTab.js:918
+msgid "Show all abilities"
+msgstr ""
+
+#. translators: %d: Number of abilities.
+#: assets/src/admin/CatalogTab.js:924
+#, js-format
+msgid "Show the %d ability in the list"
+msgid_plural "Show the %d abilities in the list"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/CatalogTab.js:972
+msgid "Showing"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:976
+msgid "Show"
+msgstr ""
+
+#. translators: %d: Number of abilities.
+#: assets/src/admin/CatalogTab.js:997
+#, js-format
+msgid "%d new ability is waiting for review"
+msgid_plural "%d new abilities are waiting for review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/CatalogTab.js:1007
+msgid "“Approve” lets each role’s and person’s settings decide, like every other ability. “Keep blocked” turns it off on every role, where you can change it later."
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1018
+msgid "Approve all new"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1032
+msgid "Search abilities"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1042
+msgid "Plugin"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1049
+msgid "All plugins"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1065
+#: assets/src/admin/CatalogTab.js:1295
+msgid "What it does"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1072
+msgid "Anything"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1079
+#: assets/src/admin/labels.js:127
+msgid "Reads"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1086
+#: assets/src/admin/labels.js:151
+msgid "Changes"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1093
+msgid "Updates (Danger Zone)"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1100
+#: assets/src/admin/labels.js:177
+msgid "Deletes"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1107
+msgid "Doesn’t say (treated like Delete)"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1114
+msgid "Deletes, or doesn’t say"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1133
+msgid "Clear filters"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1143
+msgid "No abilities match these filters."
+msgstr ""
+
+#. translators: %d: Number.
+#: assets/src/admin/CatalogTab.js:1221
+#, js-format
+msgid "%d read"
+msgstr ""
+
+#. translators: %d: Number.
+#: assets/src/admin/CatalogTab.js:1233
+#, js-format
+msgid "%d change"
+msgstr ""
+
+#. translators: %d: Number.
+#: assets/src/admin/CatalogTab.js:1245
+#, js-format
+msgid "%d Danger Zone"
+msgstr ""
+
+#. translators: %d: Number.
+#: assets/src/admin/CatalogTab.js:1257
+#, js-format
+msgid "%d new"
+msgstr ""
+
+#. translators: %d: Number of new abilities.
+#: assets/src/admin/CatalogTab.js:1275
+#, js-format
+msgid "Approve %d new"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1289
+#: assets/src/admin/LogTab.js:163
+msgid "Ability"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1301
+msgid "AI can use it for"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1308
+#: assets/src/admin/PeopleTab.js:242
+#: assets/src/admin/Roles.js:189
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: Date.
+#: assets/src/admin/CatalogTab.js:1353
+#, js-format
+msgid "Last used by AI %s"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1362
+msgid "Never used by AI"
+msgstr ""
+
+#: assets/src/admin/CatalogTab.js:1399
+msgid "I know what it does"
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:44
+msgid "These actions don’t say whether they change or delete anything, so Abilities Manager UI treats them like deleting. Turn this on only if you know what they do."
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:49
+msgid "An AI app can delete things after a vague or misunderstood request, and deleted content may not be recoverable. Turn this on only for the work that needs it, and turn it off again when it’s done."
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:54
+msgid "An AI app can overwrite what’s already there, such as settings, templates, or content, after a vague or misunderstood request, and what it replaces may not be recoverable. Turn this on only for the work that needs it, and turn it off again when it’s done."
+msgstr ""
+
+#. translators: %s: Who the actions are for, such as "Ellie" or "the Editor role".
+#: assets/src/admin/DangerZone.js:63
+#, js-format
+msgid "This doesn’t change anyone’s WordPress permissions. AI working for %s can still only change what they could change themselves in WordPress."
+msgstr ""
+
+#. translators: %s: Who the actions are for, such as "Ellie" or "the Editor role".
+#: assets/src/admin/DangerZone.js:71
+#, js-format
+msgid "This doesn’t change anyone’s WordPress permissions. AI working for %s can still only delete what they could delete themselves in WordPress."
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:80
+msgid "Turn on a Danger Zone action?"
+msgid_plural "Turn on Danger Zone actions?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Who the actions are for, such as "Ellie" or "the Editor role".
+#: assets/src/admin/DangerZone.js:92
+#, js-format
+msgid "AI working for %s will be able to use:"
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:115
+msgid "This change is recorded in Activity with your name."
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:122
+msgid "I understand the risk and want to turn this on."
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:140
+msgid "Turn on"
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:192
+msgid "Danger Zone"
+msgstr ""
+
+#. translators: %d: Number of actions turned on.
+#: assets/src/admin/DangerZone.js:198
+#, js-format
+msgid "%d action turned on"
+msgid_plural "%d actions turned on"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/DangerZone.js:211
+msgid "Actions that delete, overwrite what’s there, or don’t say what they do are off for every AI app by default, administrators included. Turn one on only when the work needs it. If an action’s plugin doesn’t say what it does and you know, choose how to treat it on the Abilities tab."
+msgstr ""
+
+#: assets/src/admin/DangerZone.js:226
+msgid "Turn all off"
+msgstr ""
+
+#: assets/src/admin/labels.js:7
+msgid "All AI paused"
+msgstr ""
+
+#: assets/src/admin/labels.js:8
+msgid "Their AI access"
+msgstr ""
+
+#: assets/src/admin/labels.js:9
+msgid "Role limit"
+msgstr ""
+
+#: assets/src/admin/labels.js:10
+msgid "Off by default"
+msgstr ""
+
+#: assets/src/admin/labels.js:11
+msgid "On by default"
+msgstr ""
+
+#: assets/src/admin/labels.js:12
+msgid "No rule"
+msgstr ""
+
+#: assets/src/admin/labels.js:13
+msgid "Rules unreadable, denied"
+msgstr ""
+
+#: assets/src/admin/labels.js:17
+msgid "Extension rule"
+msgstr ""
+
+#: assets/src/admin/labels.js:18
+msgid "WordPress said no"
+msgstr ""
+
+#: assets/src/admin/labels.js:22
+msgid "Danger Zone: turned on"
+msgstr ""
+
+#: assets/src/admin/labels.js:26
+msgid "Danger Zone: turned off"
+msgstr ""
+
+#: assets/src/admin/labels.js:30
+msgid "Action type chosen"
+msgstr ""
+
+#: assets/src/admin/labels.js:31
+msgid "Site default changed"
+msgstr ""
+
+#: assets/src/admin/labels.js:35
+msgid "New, not reviewed yet"
+msgstr ""
+
+#: assets/src/admin/labels.js:39
+msgid "Kept off for AI"
+msgstr ""
+
+#: assets/src/admin/labels.js:40
+msgid "Reviewed"
+msgstr ""
+
+#: assets/src/admin/labels.js:44
+msgid "Denied"
+msgstr ""
+
+#: assets/src/admin/labels.js:45
+msgid "Allowed"
+msgstr ""
+
+#: assets/src/admin/labels.js:46
+msgid "Succeeded"
+msgstr ""
+
+#: assets/src/admin/labels.js:47
+msgid "Failed"
+msgstr ""
+
+#: assets/src/admin/labels.js:48
+msgid "Permission changed"
+msgstr ""
+
+#: assets/src/admin/labels.js:56
+msgid "Admin"
+msgstr ""
+
+#: assets/src/admin/labels.js:57
+#: assets/src/admin/PersonView.js:83
+#: assets/src/admin/Roles.js:442
+msgid "Other"
+msgstr ""
+
+#: assets/src/admin/labels.js:69
+msgid "Its plugin says it’s safer than its name or WordPress permissions suggest, so a site admin chose how to treat it."
+msgstr ""
+
+#: assets/src/admin/labels.js:73
+msgid "Its plugin says it’s safer than its name or WordPress permissions suggest. Abilities Manager UI goes with the stricter one until a site admin reviews it."
+msgstr ""
+
+#: assets/src/admin/labels.js:80
+msgid "Its plugin doesn’t say what it does, so Abilities Manager UI went by the WordPress permissions it needs. A guess never turns anything on by itself."
+msgstr ""
+
+#: assets/src/admin/labels.js:87
+msgid "Its plugin doesn’t say what it does, so Abilities Manager UI guessed from its name. A guess never turns anything on by itself."
+msgstr ""
+
+#: assets/src/admin/labels.js:94
+msgid "Its plugin doesn’t say what it does, so a site admin chose how to treat it."
+msgstr ""
+
+#: assets/src/admin/labels.js:133
+msgid "Probably reads"
+msgstr ""
+
+#: assets/src/admin/labels.js:142
+msgid "Probably changes"
+msgstr ""
+
+#: assets/src/admin/labels.js:159
+msgid "Updates"
+msgstr ""
+
+#: assets/src/admin/labels.js:163
+msgid "Its plugin says this can overwrite what’s already there, so it’s in the Danger Zone with actions that delete."
+msgstr ""
+
+#: assets/src/admin/labels.js:173
+msgid "Probably deletes"
+msgstr ""
+
+#: assets/src/admin/labels.js:183
+msgid "Doesn’t say, treated like delete"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:77
+msgid "Every action an AI app tried, whether Abilities Manager UI allowed or blocked it, plus every change to AI permissions. Entries are kept for 30 days."
+msgstr ""
+
+#: assets/src/admin/LogTab.js:88
+#: assets/src/admin/LogTab.js:157
+msgid "Who"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:92
+msgid "Anyone"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:112
+#: assets/src/admin/LogTab.js:169
+msgid "Outcome"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:119
+msgid "Any outcome"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:142
+msgid "Refresh"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:151
+msgid "When"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:175
+msgid "Why"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:181
+msgid "Via"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:187
+msgid "Input"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:206
+msgid "Logged out"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:212
+msgid "AI"
+msgstr ""
+
+#: assets/src/admin/LogTab.js:274
+msgid "No activity yet. When an AI app tries something on this site, it shows up here."
+msgstr ""
+
+#: assets/src/admin/LogTab.js:292
+msgid "Load older entries"
+msgstr ""
+
+#: assets/src/admin/Overview.js:41
+msgid "View and search content"
+msgstr ""
+
+#: assets/src/admin/Overview.js:45
+#: assets/src/admin/Overview.js:54
+msgid "Not allowed"
+msgstr ""
+
+#: assets/src/admin/Overview.js:50
+msgid "Create and edit content"
+msgstr ""
+
+#: assets/src/admin/Overview.js:59
+msgid "Remove content"
+msgstr ""
+
+#: assets/src/admin/Overview.js:60
+msgid "Off unless a role turns it on"
+msgstr ""
+
+#: assets/src/admin/Overview.js:83
+msgid "Fully protected"
+msgstr ""
+
+#: assets/src/admin/Overview.js:87
+msgid "Partly protected"
+msgstr ""
+
+#: assets/src/admin/Overview.js:91
+msgid "Limited protection"
+msgstr ""
+
+#: assets/src/admin/Overview.js:116
+#: assets/src/admin/Overview.js:159
+msgid "AI connection"
+msgstr ""
+
+#: assets/src/admin/Overview.js:122
+msgid "No AI Connection Found"
+msgstr ""
+
+#: assets/src/admin/Overview.js:128
+msgid "AI apps like Claude or ChatGPT need a connector plugin to reach WordPress. Install one and Abilities Manager UI will check every action they try."
+msgstr ""
+
+#: assets/src/admin/Overview.js:138
+msgid "Install MCP Adapter"
+msgstr ""
+
+#: assets/src/admin/Overview.js:166
+msgid "Fully Protected"
+msgstr ""
+
+#: assets/src/admin/Overview.js:170
+msgid "Partly Protected"
+msgstr ""
+
+#: assets/src/admin/Overview.js:176
+msgid "AI apps reach WordPress through a connector plugin. Before an AI app uses an ability, Abilities Manager UI checks it against the rules on this page."
+msgstr ""
+
+#. translators: %s: Connector names, such as "MCP Adapter".
+#: assets/src/admin/Overview.js:271
+#, js-format
+msgid "%s: fully protected"
+msgstr ""
+
+#. translators: %s: Connector names, such as "MCP Adapter".
+#: assets/src/admin/Overview.js:281
+#, js-format
+msgid "%s: partly protected"
+msgstr ""
+
+#: assets/src/admin/Overview.js:288
+msgid "No AI connection found"
+msgstr ""
+
+#: assets/src/admin/Overview.js:294
+msgid "Site default:"
+msgstr ""
+
+#. translators: %d: Number of AI apps.
+#: assets/src/admin/Overview.js:305
+#: assets/src/admin/PersonView.js:272
+#, js-format
+msgid "%d AI app connected"
+msgid_plural "%d AI apps connected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/Overview.js:322
+msgid "Expand summary"
+msgstr ""
+
+#: assets/src/admin/Overview.js:345
+msgid "Summary"
+msgstr ""
+
+#: assets/src/admin/Overview.js:353
+msgid "Collapse summary"
+msgstr ""
+
+#: assets/src/admin/Overview.js:367
+msgid "Site default for AI"
+msgstr ""
+
+#: assets/src/admin/Overview.js:371
+msgid "Site default (setup not finished)"
+msgstr ""
+
+#: assets/src/admin/Overview.js:378
+#: assets/src/admin/ui.js:453
+msgid "Recommended"
+msgstr ""
+
+#. translators: 1: Roles using the default. 2: All roles.
+#: assets/src/admin/Overview.js:428
+#, js-format
+msgid "Used by %1$d of %2$d roles"
+msgstr ""
+
+#: assets/src/admin/Overview.js:457
+msgid "AI apps connected"
+msgstr ""
+
+#. translators: %d: Number of accounts.
+#: assets/src/admin/Overview.js:472
+#, js-format
+msgid "across %d account"
+msgid_plural "across %d accounts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/Overview.js:480
+msgid "none yet"
+msgstr ""
+
+#. translators: %d: Number of AI apps.
+#. translators: %d: Number of apps.
+#: assets/src/admin/Overview.js:520
+#: assets/src/admin/PeopleTab.js:312
+#, js-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of accounts.
+#: assets/src/admin/Overview.js:535
+#, js-format
+msgid "+%d more"
+msgstr ""
+
+#: assets/src/admin/Overview.js:546
+msgid "When someone connects an AI app, it shows up here with the account it works as."
+msgstr ""
+
+#: assets/src/admin/Overview.js:560
+msgid "See people"
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PeopleTab.js:130
+#, js-format
+msgid "%s has an AI app connected, but everything is turned off for it."
+msgstr ""
+
+#. translators: %d: Number of people.
+#: assets/src/admin/PeopleTab.js:138
+#, js-format
+msgid "%d people have AI apps connected, but everything is turned off for them."
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:150
+msgid "Get started"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:158
+msgid "Your site has an AI connection, so AI apps can reach it."
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:162
+msgid "Install an AI connection plugin, such as MCP Adapter."
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:168
+msgid "Choose who uses AI: you, a teammate, or a dedicated agent account for an automated tool."
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:174
+msgid "AI follows the site’s default until you allow more or less for a role or a person."
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:205
+msgid "AI Capabilities, By User"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:211
+msgid "An AI app never has an account of its own: it signs in as a WordPress user and can only do what that user is allowed to. Listed here are you, anyone who has connected an AI app, dedicated agent accounts, and anyone with their own AI settings. Everyone else simply follows their role."
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:229
+msgid "What AI can do as them"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:235
+msgid "Connected AI apps"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:284
+msgid "Dedicated agent account"
+msgstr ""
+
+#. translators: %s: Date.
+#: assets/src/admin/PeopleTab.js:325
+#, js-format
+msgid "Last used %s"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:334
+msgid "Never used"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:342
+msgid "None connected"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:360
+msgid "Set up"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:364
+#: assets/src/admin/Roles.js:902
+msgid "Edit"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:383
+msgid "Need different rules for one person or tool?"
+msgstr ""
+
+#: assets/src/admin/PeopleTab.js:389
+msgid "Give a teammate their own AI settings instead of their role’s, or create a separate account just for an automated AI agent, so its actions are easy to spot in the activity log."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:193
+msgid "An account just for an AI agent, so these settings cover everything it does on this site. They win over its role’s settings."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:198
+msgid "What your AI apps can do. These settings apply to you only, and win over your role’s settings."
+msgstr ""
+
+#. translators: %1$s: Person's name.
+#: assets/src/admin/PersonView.js:205
+#, js-format
+msgid "What AI apps can do when they work for %1$s. These settings apply to %1$s only, and win over their role’s settings."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:219
+#: assets/src/admin/Roles.js:589
+msgid "Site default"
+msgstr ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/PersonView.js:223
+#: assets/src/admin/Roles.js:465
+#, js-format
+msgid "the %s role"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:226
+msgid "the site default"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:232
+msgid "MCP"
+msgstr ""
+
+#. translators: 1: Person's name. 2: WordPress role.
+#: assets/src/admin/PersonView.js:288
+#, js-format
+msgid "These settings only limit AI. They don’t change what %1$s can do in WordPress: their AI can never do more than their %2$s role allows, whatever you turn on here."
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PersonView.js:297
+#, js-format
+msgid "These settings only limit AI. They don’t change what %s can do in WordPress: their AI can never do more than their WordPress role allows, whatever you turn on here."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:307
+msgid "Paused: no AI can use an ability until you resume it."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:315
+#: assets/src/admin/Roles.js:583
+#: assets/src/admin/ui.js:378
+msgid "What AI can do"
+msgstr ""
+
+#. translators: %s: Where the level comes from, such as "the Editor role".
+#: assets/src/admin/PersonView.js:326
+#, js-format
+msgid "Following %s. If that changes, this person’s AI changes with it."
+msgstr ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/PersonView.js:336
+#, js-format
+msgid "Custom: %d action chosen one by one below."
+msgid_plural "Custom: %d actions chosen one by one below."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PersonView.js:346
+#, js-format
+msgid "Set just for %s. Changes to their role won’t affect it."
+msgstr ""
+
+#. translators: %s: Where the level comes from, such as "the Editor role".
+#: assets/src/admin/PersonView.js:355
+#, js-format
+msgid "Follow %s instead"
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PersonView.js:369
+#, js-format
+msgid "Not available: %s’s role can only read in WordPress, so WordPress would refuse any change their AI asks for."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:390
+msgid "Everything is off. Pick a level above."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:399
+msgid "Can read"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:403
+msgid "Can make changes"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:410
+msgid "Can use actions that don’t say what they do"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:417
+msgid "Can overwrite what’s there"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:424
+msgid "Can delete"
+msgstr ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/PersonView.js:446
+#, js-format
+msgid "%d action"
+msgid_plural "%d actions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/PersonView.js:461
+msgid "Can’t delete anything"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:470
+#: assets/src/admin/Roles.js:624
+msgid "Fine-tune by plugin"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:476
+msgid "Each plugin adds its own actions for AI. Set a whole plugin at once, or open it to switch single actions on or off for this person only."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:487
+msgid "Show plugins and actions"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:498
+#: assets/src/admin/Roles.js:641
+msgid "Search actions"
+msgstr ""
+
+#. translators: 1: Allowed count. 2: Total count.
+#: assets/src/admin/PersonView.js:542
+#: assets/src/admin/Roles.js:682
+#, js-format
+msgid "%1$d of %2$d allowed"
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PersonView.js:653
+#, js-format
+msgid "%s’s role can only read in WordPress, so actions that delete are locked. Actions that don’t say what they do stay available, but they only work if their plugin lets any signed-in person use them."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:673
+msgid "Connecting AI apps"
+msgstr ""
+
+#. translators: 1: Number of app passwords. 2: Date.
+#: assets/src/admin/PersonView.js:684
+#, js-format
+msgid "%1$d app password, last used %2$s."
+msgid_plural "%1$d app passwords, last used %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/PersonView.js:696
+msgid "never"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:701
+msgid "No AI app is connected yet. AI apps sign in with an app password (WordPress calls it an Application Password)."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:712
+msgid "Connect an AI app"
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PersonView.js:724
+#, js-format
+msgid "Open %s’s app passwords"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:743
+msgid "Disconnect all apps"
+msgstr ""
+
+#. translators: %s: Person's name.
+#: assets/src/admin/PersonView.js:754
+#, js-format
+msgid "%s creates app passwords on their own profile, because the password belongs to them."
+msgstr ""
+
+#. translators: %s: Connection name, such as MCP Adapter.
+#: assets/src/admin/PersonView.js:776
+#, js-format
+msgid "Can connect through %s"
+msgstr ""
+
+#: assets/src/admin/PersonView.js:784
+msgid "Turn this off to cut AI apps off completely, whatever is allowed above."
+msgstr ""
+
+#: assets/src/admin/PersonView.js:803
+msgid "Remove this agent"
+msgstr ""
+
+#. translators: %s: Level name, such as "Make changes, never delete".
+#: assets/src/admin/Roles.js:59
+#, js-format
+msgid "%s (this role can only read)"
+msgstr ""
+
+#. translators: %s: Level name, such as "Read only".
+#: assets/src/admin/Roles.js:68
+#, js-format
+msgid "%s (site default)"
+msgstr ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/Roles.js:89
+#, js-format
+msgid "Not available: the %s role can only read in WordPress, so WordPress would refuse any change its AI asks for."
+msgstr ""
+
+#: assets/src/admin/Roles.js:153
+msgid "AI Capabilities, By Role"
+msgstr ""
+
+#: assets/src/admin/Roles.js:159
+msgid "An AI app works as the person who connected it, so it follows that person’s role. Pick a level for each role, or customize it action by action. A role’s AI can only do what that role can already do in WordPress."
+msgstr ""
+
+#: assets/src/admin/Roles.js:170
+msgid "Role"
+msgstr ""
+
+#: assets/src/admin/Roles.js:176
+msgid "AI is allowed to"
+msgstr ""
+
+#: assets/src/admin/Roles.js:182
+msgid "What that allows"
+msgstr ""
+
+#: assets/src/admin/Roles.js:244
+msgid "Can only read in WordPress"
+msgstr ""
+
+#. translators: %d: Number of people.
+#: assets/src/admin/Roles.js:254
+#, js-format
+msgid "%d using AI"
+msgid_plural "%d using AI"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/Roles.js:273
+#, js-format
+msgid "What AI can do for the %s role"
+msgstr ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/Roles.js:304
+#, js-format
+msgid "Plus %d action customized"
+msgid_plural "Plus %d actions customized"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/Roles.js:318
+#, js-format
+msgid "Including %d that deletes"
+msgid_plural "Including %d that delete"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/Roles.js:335
+msgid "Customize"
+msgstr ""
+
+#: assets/src/admin/Roles.js:356
+msgid "Hide roles with no users"
+msgstr ""
+
+#. translators: %d: Number of roles.
+#: assets/src/admin/Roles.js:362
+#, js-format
+msgid "Show %d role with no users"
+msgid_plural "Show %d roles with no users"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/Roles.js:554
+#, js-format
+msgid "What AI apps can do when they work for anyone with the %s role. A person’s own settings win over these."
+msgstr ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/Roles.js:565
+#, js-format
+msgid "These settings only limit AI. They don’t change what the %s role can do in WordPress, so allowing an action here does nothing if the role can’t already do it."
+msgstr ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/Roles.js:574
+#, js-format
+msgid "The %s role can only read in WordPress, so its AI can’t go above Read only. If a plugin lets any signed-in person use an action that changes something, you can switch that one action on below."
+msgstr ""
+
+#: assets/src/admin/Roles.js:595
+msgid "Following the site default, Make changes, never delete. This role can only read in WordPress, so its AI stays at Read only."
+msgstr ""
+
+#: assets/src/admin/Roles.js:599
+msgid "Following the site default. If you change the site default, this role changes with it."
+msgstr ""
+
+#: assets/src/admin/Roles.js:609
+msgid "Set just for this role. Changing the site default won’t affect it."
+msgstr ""
+
+#: assets/src/admin/Roles.js:613
+msgid "Use the site default instead"
+msgstr ""
+
+#. translators: %s: The role's level, such as "Read only".
+#: assets/src/admin/Roles.js:632
+#, js-format
+msgid "Each plugin adds its own actions for AI. Everything starts from the level above (%s). Set a whole plugin at once, or open it to switch single actions on or off for this role."
+msgstr ""
+
+#: assets/src/admin/Roles.js:731
+msgid "Reset to role level"
+msgstr ""
+
+#: assets/src/admin/Roles.js:754
+msgid "set for this role"
+msgstr ""
+
+#. translators: %s: Role name.
+#: assets/src/admin/Roles.js:809
+#, js-format
+msgid "The %s role can only read in WordPress, so actions that delete are locked. Actions that don’t say what they do stay available, but they only work if their plugin lets any signed-in person use them."
+msgstr ""
+
+#: assets/src/admin/Roles.js:821
+msgid "People in this role"
+msgstr ""
+
+#. translators: %d: Number of AI apps.
+#: assets/src/admin/Roles.js:876
+#, js-format
+msgid "%d AI app"
+msgid_plural "%d AI apps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/Roles.js:915
+msgid "Nobody in this role has an AI app connected or settings of their own."
+msgstr ""
+
+#. translators: %d: Number of users.
+#: assets/src/admin/Roles.js:925
+#, js-format
+msgid "%d other user in this role follows the role’s settings."
+msgid_plural "%d other users in this role follow the role’s settings."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/Setup.js:57
+msgid "Set up Abilities Manager UI"
+msgstr ""
+
+#: assets/src/admin/Setup.js:61
+msgid "Default for AI"
+msgstr ""
+
+#: assets/src/admin/Setup.js:78
+msgid "Abilities Manager UI decides which abilities AI apps can use on this site. Right now AI can only use abilities that read. First, is AI already in use here?"
+msgstr ""
+
+#. translators: %d: Number of people.
+#: assets/src/admin/Setup.js:87
+#, js-format
+msgid "%d person here already has an AI app connected."
+msgid_plural "%d people here already have AI apps connected."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/Setup.js:103
+msgid "Not yet, or only for testing"
+msgstr ""
+
+#: assets/src/admin/Setup.js:107
+msgid "Start locked down and open things up as you need them."
+msgstr ""
+
+#: assets/src/admin/Setup.js:114
+msgid "Yes, people already use AI to work on this site"
+msgstr ""
+
+#: assets/src/admin/Setup.js:118
+msgid "Keep their AI working, without letting it delete anything."
+msgstr ""
+
+#: assets/src/admin/Setup.js:127
+msgid "Decide later"
+msgstr ""
+
+#: assets/src/admin/Setup.js:133
+msgid "Next"
+msgstr ""
+
+#: assets/src/admin/Setup.js:145
+msgid "What can AI do when you haven’t set anything for a role or a person? You can change this any time, and allow more or less for any role or person."
+msgstr ""
+
+#. translators: %s: Option name.
+#: assets/src/admin/Setup.js:159
+#, js-format
+msgid "%s (suggested)"
+msgstr ""
+
+#: assets/src/admin/Setup.js:170
+msgid "Deleting stays off for everyone, administrators included. Turn it on for a role or a person in the Danger Zone when the work needs it. Either way, AI can never do more than the person it works for."
+msgstr ""
+
+#: assets/src/admin/Setup.js:181
+msgid "Back"
+msgstr ""
+
+#: assets/src/admin/Setup.js:201
+msgid "Save and finish"
+msgstr ""
+
+#: assets/src/admin/Setup.js:205
+msgid "Save"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:44
+msgid "What does it really do?"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:50
+msgid "Its plugin says it’s safer than its name or WordPress permissions suggest. Your answer decides which levels include it and whether it sits in the Danger Zone. It doesn’t turn it on or off by itself."
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:54
+msgid "Its plugin doesn’t say. Your answer decides which levels include it and whether it sits in the Danger Zone. It doesn’t turn it on or off by itself."
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:64
+msgid "Not sure: use the stricter one"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:68
+msgid "Not sure: use the guess"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:75
+msgid "Only reads (views or searches)"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:82
+msgid "Changes things (creates or edits)"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:89
+msgid "Deletes things"
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:102
+msgid "Treat this as read only?"
+msgstr ""
+
+#. translators: %s: Action name.
+#: assets/src/admin/TreatAs.js:112
+#, js-format
+msgid "“%s” will be handled like any other action that only reads. Every role whose level is Read only or Make changes, never delete will let AI use it, unless that role or a person’s own setting turns it off."
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:121
+msgid "Its plugin says it’s safer than its name or the WordPress permissions it needs suggest. Only do this if you know it just reads. This choice is recorded in Activity with your name."
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:125
+msgid "Its plugin doesn’t say whether it changes anything. Only do this if you know it just reads. This choice is recorded in Activity with your name."
+msgstr ""
+
+#: assets/src/admin/TreatAs.js:146
+msgid "Treat as read only"
+msgstr ""
+
+#: assets/src/admin/ui.js:142
+msgid "allowed"
+msgstr ""
+
+#: assets/src/admin/ui.js:146
+msgid "not allowed"
+msgstr ""
+
+#: assets/src/admin/ui.js:166
+msgid "An AI app asks"
+msgstr ""
+
+#: assets/src/admin/ui.js:167
+msgid "For example, to delete a post for Ellie."
+msgstr ""
+
+#: assets/src/admin/ui.js:175
+msgid "Abilities Manager UI checks"
+msgstr ""
+
+#: assets/src/admin/ui.js:179
+msgid "Is AI allowed to do this for Ellie? Set on this page."
+msgstr ""
+
+#: assets/src/admin/ui.js:187
+msgid "WordPress checks"
+msgstr ""
+
+#: assets/src/admin/ui.js:191
+msgid "Can Ellie do this in WordPress? That’s set by Ellie’s role, and Abilities Manager UI never changes it."
+msgstr ""
+
+#: assets/src/admin/ui.js:199
+msgid "Only then it happens"
+msgstr ""
+
+#: assets/src/admin/ui.js:203
+msgid "If either check says no, nothing happens."
+msgstr ""
+
+#: assets/src/admin/ui.js:217
+msgid "Abilities Manager UI Only Limits AI, Never Adds Permissions"
+msgstr ""
+
+#: assets/src/admin/ui.js:223
+msgid "Every AI action has to pass two checks. Allowing something here doesn’t give anyone a new WordPress permission: turning on Delete for Subscribers won’t let a Subscriber’s AI delete anything, because Subscribers can’t delete in WordPress."
+msgstr ""
+
+#: assets/src/admin/ui.js:268
+msgid "AI can’t use any ability."
+msgstr ""
+
+#: assets/src/admin/ui.js:276
+msgid "AI can view and search content, like listing posts or opening an order. It can’t change anything."
+msgstr ""
+
+#: assets/src/admin/ui.js:287
+msgid "AI can view, create, and edit content. Deleting stays off."
+msgstr ""
+
+#. translators: 1: Number of actions on beyond the level. 2: How many of them are in the Danger Zone.
+#: assets/src/admin/ui.js:351
+#, js-format
+msgid "%1$d more action is also on, %2$d of them in the Danger Zone."
+msgid_plural "%1$d more actions are also on, %2$d of them in the Danger Zone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of actions on beyond the level.
+#: assets/src/admin/ui.js:363
+#, js-format
+msgid "%d more action is also on."
+msgid_plural "%d more actions are also on."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/ui.js:431
+#, js-format
+msgid "+%d that deletes"
+msgid_plural "+%d that delete"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of actions.
+#: assets/src/admin/ui.js:441
+#, js-format
+msgid "+%d action"
+msgid_plural "+%d actions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/admin/ui.js:519
+msgid "Editing a role"
+msgstr ""
+
+#: assets/src/admin/ui.js:520
+msgid "Editing one person"
+msgstr ""
+
+#: assets/src/admin/ui.js:524
+msgid "Editing an agent account"
+msgstr ""
+
+#: assets/src/admin/ui.js:611
+msgid "Read and change"
+msgstr ""
+
+#: assets/src/admin/ui.js:631
+msgid "Mixed. Set all:"
+msgstr ""
+
+#: assets/src/admin/ui.js:635
+msgid "Set all:"
+msgstr ""
+
+#: assets/src/admin/ui.js:655
+msgid "Guessed actions aren’t included. Switch those on one at a time."
+msgstr ""
